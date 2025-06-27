@@ -1,0 +1,1 @@
+variable "bucket_name" { default = "chronic-disease-models" }
